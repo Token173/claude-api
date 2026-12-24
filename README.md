@@ -8,7 +8,9 @@ Token173（https://token173.net）做的是把官方额度批量买下来、架�
 
 | 模型 ID | 常用场景 |
 |---|---|
-| `claude-opus-5-5` | 复杂重构、跨文件改代码、长文档推理 |
+| `claude-opus-5-6` | 新旗舰：长程 Agent 编码、视觉与空间理解、跨文件重构（12 月 21 日发布） |
+| `claude-sonnet-5-6` | 新一代日常主力，速度与质量平衡，高频任务 |
+| `claude-opus-5-5` | 上一代旗舰：复杂重构、跨文件改代码、长文档推理 |
 | `claude-sonnet-5-5` | 日常主力，速度和质量折中 |
 | `claude-haiku-5-5` | 分类、抽取、批量清洗，便宜跑量 |
 | `claude-fable-5-2`、`claude-fable-5-1`、`claude-fable-5` | 创意写作、文案改写、长周期前沿任务 |
@@ -44,7 +46,7 @@ client = anthropic.Anthropic(
 )
 
 msg = client.messages.create(
-    model="claude-sonnet-5-5",
+    model="claude-sonnet-5-6",
     max_tokens=1024,
     messages=[{"role": "user", "content": "这个函数有什么性能问题？"}],
 )
@@ -59,7 +61,7 @@ Node.js 同理，`new Anthropic({ apiKey, baseURL })` 两个参数换掉即可�
 |---|---|
 | Cursor | Settings → Models → 勾 Override Anthropic Base URL，填 `https://token173.net`，Key 填令牌 |
 | Cline | API Provider 选 Anthropic，Base URL 填 `https://token173.net` |
-| Cherry Studio | 供应商选 Anthropic，API 地址 `https://token173.net`，模型名手填 `claude-opus-5-5` |
+| Cherry Studio | 供应商选 Anthropic，API 地址 `https://token173.net`，模型名手填 `claude-opus-5-6` |
 | LobeChat | 同上，自定义 Anthropic 端点 |
 | OneAPI / NewAPI | 作为 Anthropic 类型渠道接入 |
 
@@ -96,6 +98,7 @@ Node.js 同理，`new Anthropic({ apiKey, baseURL })` 两个参数换掉即可�
 ## 相关
 
 - 接入文档全集：https://docs.token173.net
+- Claude 5.6 专题：[claude-5.6](https://github.com/Token173/claude-5.6)
 - GPT 专题：[gpt-api](https://github.com/Token173/gpt-api)
 - Gemini 专题：[gemini-api](https://github.com/Token173/gemini-api)
 - 多模型对比：[2026-Token173-Claude-ChatGPT-Grok-Gemini-AI-API](https://github.com/Token173/2026-Token173-Claude-ChatGPT-Grok-Gemini-AI-API)
