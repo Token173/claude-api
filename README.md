@@ -2,7 +2,7 @@
 
 Anthropic 官方 API 对国内用户是硬门槛：注册要海外手机号，付款只认境外信用卡，国内 IP 直接访问 `api.anthropic.com` 基本是 403 或超时。就算靠代理注册成功，IP 一飘、用量一异常，账号说封就封，充进去的钱拿不回来。
 
-Token173（https://token173.net）做的是把官方额度批量买下来、架国内节点、按 Anthropic 协议对外提供入口。你要做的只有一件事：把 `base_url` 和 Key 换掉，其余代码不动。
+Token173（<https://token173.net>）做的是把官方额度批量买下来、架国内节点、按 Anthropic 协议对外提供入口。你要做的只有一件事：把 `base_url` 和 Key 换掉，其余代码不动。
 
 ## 能调的 Claude 模型
 
@@ -97,7 +97,7 @@ Node.js 同理，`new Anthropic({ apiKey, baseURL })` 两个参数换掉即可�
 
 ## 相关
 
-- 接入文档全集：https://docs.token173.net
+- 接入文档全集：<https://docs.token173.net>
 - Claude 5.6 专题：[claude-5.6](https://github.com/Token173/claude-opus-5-6)
 - GPT 专题：[gpt-api](https://github.com/Token173/gpt-api)
 - Gemini 专题：[gemini-api](https://github.com/Token173/gemini-api)
