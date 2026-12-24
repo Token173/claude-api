@@ -98,7 +98,7 @@ Node.js 同理，`new Anthropic({ apiKey, baseURL })` 两个参数换掉即可�
 ## 相关
 
 - 接入文档全集：https://docs.token173.net
-- Claude 5.6 专题：[claude-5.6](https://github.com/Token173/claude-5.6)
+- Claude 5.6 专题：[claude-5.6](https://github.com/Token173/claude-opus-5-6)
 - GPT 专题：[gpt-api](https://github.com/Token173/gpt-api)
 - Gemini 专题：[gemini-api](https://github.com/Token173/gemini-api)
 - 多模型对比：[2026-Token173-Claude-ChatGPT-Grok-Gemini-AI-API](https://github.com/Token173/2026-Token173-Claude-ChatGPT-Grok-Gemini-AI-API)
